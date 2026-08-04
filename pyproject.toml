@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "clientreport"
+version = "0.1.0"
+description = "Open-source, self-hosted client reporting for marketing agencies. One config file → a branded report from GA4, Google Ads, Meta, HubSpot & CallRail."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Shah Nawaz", email = "hiraanwar04.work@gmail.com" }]
+keywords = [
+    "marketing", "agency", "reporting", "client-report", "ga4",
+    "google-analytics", "hubspot", "callrail", "dashboard", "seo",
+    "google-ads", "meta-ads", "self-hosted",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Office/Business",
+    "Topic :: Internet :: WWW/HTTP :: Site Management",
+]
+# Zero required runtime dependencies. Reports render with the standard library
+# alone. API connectors use urllib. This is deliberate: no bloat, no lockfile
+# churn, `pip install clientreport` and you are done.
+dependencies = []
+
+[project.optional-dependencies]
+# PDF export is optional and only pulled in if you ask for it.
+pdf = ["playwright>=1.40"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+clientreport = "clientreport.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/nawazxz/clientreport"
+Repository = "https://github.com/nawazxz/clientreport"
+Issues = "https://github.com/nawazxz/clientreport/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/clientreport"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

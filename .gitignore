@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# clientreport output
+*.report.html
+report.html
+out/
+reports/
+
+# Secrets — never commit credentials or client tokens
+.env
+*.credentials.json
+service-account*.json
+
+# OS
+.DS_Store
+Thumbs.db

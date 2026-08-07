@@ -8,13 +8,23 @@ other wiring required.
 from __future__ import annotations
 
 from .base import Connector, ConnectorError, DictSource, SourceLike
+from .callrail import CallRailConnector
 from .csv_source import CSVConnector
 from .demo import DemoConnector
+from .ga4 import GA4Connector
+from .google_ads import GoogleAdsConnector
+from .hubspot import HubSpotConnector
+from .meta_ads import MetaAdsConnector
 
 _REGISTRY: dict[str, type[Connector]] = {
     c.key: c
     for c in (
         DemoConnector,
+        GA4Connector,
+        GoogleAdsConnector,
+        MetaAdsConnector,
+        HubSpotConnector,
+        CallRailConnector,
         CSVConnector,
     )
 }

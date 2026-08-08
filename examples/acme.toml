@@ -1,0 +1,32 @@
+# Example client config. Copy it, swap in your own property ids and tokens.
+# Build with:  clientreport run examples/acme.toml --open
+
+[client]
+name = "Acme Home Services"
+period = "last_30_days"
+# logo = "https://acme.example.com/logo.png"
+
+[agency]
+name = "Bright Digital"
+brand_color = "#4f46e5"
+footer = "Confidential — prepared for Acme Home Services"
+
+[[source]]
+type = "ga4"
+property_id = "123456789"
+access_token = "env:GA4_ACCESS_TOKEN"
+
+[[source]]
+type = "google_ads"
+customer_id = "1234567890"
+developer_token = "env:GADS_DEV_TOKEN"
+access_token = "env:GADS_ACCESS_TOKEN"
+
+[[source]]
+type = "hubspot"
+token = "env:HUBSPOT_TOKEN"
+
+[[source]]
+type = "callrail"
+account_id = "ACCxxxxxxxx"
+api_key = "env:CALLRAIL_KEY"

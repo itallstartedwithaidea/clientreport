@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="generator" content="clientreport"/>
+<title>Acme Home Services — Report</title>
+<style>
+:root { --brand: #4f46e5; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #f4f5f7; color: #1a1d24;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.cr-page { max-width: 900px; margin: 0 auto; padding: 32px 24px 64px; }
+.cr-header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 24px 28px; background: #fff; border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(16,24,40,.06); margin-bottom: 22px;
+  border-top: 4px solid var(--brand);
+}
+.cr-head-left { display: flex; align-items: center; gap: 16px; }
+.cr-logo { height: 44px; width: auto; border-radius: 8px; }
+.cr-client { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
+.cr-period { color: #667085; font-size: 13px; margin-top: 2px; }
+.cr-head-right { text-align: right; }
+.cr-agency { font-size: 13px; font-weight: 600; color: var(--brand); }
+.cr-dates { font-size: 12px; color: #98a2b3; margin-top: 2px; }
+
+.cr-section {
+  background: #fff; border-radius: 16px; padding: 22px 24px; margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(16,24,40,.06);
+}
+.cr-section-title {
+  font-size: 15px; font-weight: 700; margin: 0 0 18px; letter-spacing: -0.01em;
+  display: flex; align-items: center; gap: 8px; text-transform: none;
+}
+.cr-dot-mark {
+  width: 9px; height: 9px; border-radius: 3px; background: var(--brand);
+  display: inline-block;
+}
+
+.cr-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.cr-kpi {
+  background: #fafbfc; border: 1px solid #eef0f4; border-radius: 12px; padding: 14px 16px;
+}
+.cr-kpi-label { font-size: 12px; color: #667085; font-weight: 500; }
+.cr-kpi-value { font-size: 26px; font-weight: 700; margin: 6px 0 4px; letter-spacing: -0.02em; }
+.cr-delta { font-size: 12px; font-weight: 600; }
+.cr-up { color: #0a8f5b; }
+.cr-down { color: #d1453b; }
+.cr-flat { color: #98a2b3; }
+
+.cr-charts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 18px; }
+.cr-chart-card { border: 1px solid #eef0f4; border-radius: 12px; padding: 14px 16px 8px; }
+.cr-chart-title { font-size: 13px; font-weight: 600; color: #344054; margin-bottom: 6px; }
+.cr-chart { width: 100%; height: auto; }
+.cr-grid { stroke: #eef0f4; stroke-width: 1; }
+.cr-ylabel { fill: #98a2b3; font-size: 10px; text-anchor: end; }
+.cr-xlabel { fill: #98a2b3; font-size: 10px; text-anchor: middle; }
+.cr-dot { fill: #fff; stroke: var(--brand); stroke-width: 2; }
+.cr-donut { width: 140px; height: 140px; }
+.cr-donut-value { font-size: 26px; font-weight: 700; text-anchor: middle; fill: #1a1d24; }
+.cr-donut-label { font-size: 11px; text-anchor: middle; fill: #667085; }
+
+.cr-table-card { margin-top: 18px; border: 1px solid #eef0f4; border-radius: 12px; padding: 14px 16px; }
+.cr-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.cr-table th {
+  text-align: left; color: #667085; font-weight: 600; font-size: 11px;
+  text-transform: uppercase; letter-spacing: .03em; padding: 8px 10px;
+  border-bottom: 1px solid #eef0f4;
+}
+.cr-table td { padding: 9px 10px; border-bottom: 1px solid #f4f5f7; }
+.cr-table tr:last-child td { border-bottom: none; }
+
+.cr-note { font-size: 13px; color: #667085; margin: 16px 0 0; line-height: 1.5; }
+.cr-footer { text-align: center; color: #98a2b3; font-size: 12px; padding: 12px 0; }
+
+@media (max-width: 640px) {
+  .cr-kpis { grid-template-columns: repeat(2, 1fr); }
+  .cr-charts { grid-template-columns: 1fr; }
+  .cr-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .cr-head-right { text-align: left; }
+}
+@media print {
+  body { background: #fff; }
+  .cr-page { max-width: none; padding: 0; }
+  .cr-section, .cr-header { box-shadow: none; border: 1px solid #eef0f4; break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="cr-page">
+<header class="cr-header">
+  <div class="cr-head-left">
+    
+    <div>
+      <div class="cr-client">Acme Home Services</div>
+      <div class="cr-period">Last 30 Days</div>
+    </div>
+  </div>
+  <div class="cr-head-right">
+    <div class="cr-agency">Prepared by Bright Digital</div>
+    <div class="cr-dates">Jul 09 – Aug 07, 2026</div>
+  </div>
+</header>
+<section class="cr-section">
+  <h2 class="cr-section-title"><span class="cr-dot-mark"></span>Website — Google Analytics 4</h2>
+  <div class="cr-kpis"><div class="cr-kpi">
+  <div class="cr-kpi-label">Users</div>
+  <div class="cr-kpi-value">14.8K</div>
+  <span class="cr-delta cr-up">▲ +20.4%</span>
+</div><div class="cr-kpi">
+  <div class="cr-kpi-label">Sessions</div>
+  <div class="cr-kpi-value">19.2K</div>
+  <span class="cr-delta cr-up">▲ +14.0%</span>
+</div><div class="cr-kpi">
+  <div class="cr-kpi-label">Engagement rate</div>
+  <div class="cr-kpi-value">61.4%</div>
+  <span class="cr-delta cr-up">▲ +6.0%</span>
+</div><div class="cr-kpi">
+  <div class="cr-kpi-label">Avg. engagement time</div>
+  <div class="cr-kpi-value">2:22</div>
+  <span class="cr-delta cr-up">▲ +10.9%</span>
+</div></div>
+  <div class="cr-charts"><div class="cr-chart-card">
+  <div class="cr-chart-title">Sessions over time</div>
+  <svg viewBox="0 0 520 220" class="cr-chart" role="img" aria-label="Sessions over time">
+  <defs>
+    <linearGradient id="grad33409" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <line x1="44" y1="18.0" x2="504" y2="18.0" class="cr-grid"/><text x="36" y="22.0" class="cr-ylabel">2k</text><line x1="44" y1="102.0" x2="504" y2="102.0" class="cr-grid"/><text x="36" y="106.0" class="cr-ylabel">1k</text><line x1="44" y1="186.0" x2="504" y2="186.0" class="cr-grid"/><text x="36" y="190.0" class="cr-ylabel">0</text><text x="44.0" y="208" class="cr-xlabel">Jul 09</text><text x="127.6" y="208" class="cr-xlabel">Jul 14</text><text x="211.3" y="208" class="cr-xlabel">Jul 20</text><text x="294.9" y="208" class="cr-xlabel">Jul 25</text><text x="378.5" y="208" class="cr-xlabel">Jul 30</text><text x="462.2" y="208" class="cr-xlabel">Aug 04</text>
+  <polygon points="44.0,186.0 44.0,117.1 85.8,109.6 127.6,98.6 169.5,102.8 211.3,86.9 253.1,75.1 294.9,84.4 336.7,64.2 378.5,69.2 420.4,51.6 462.2,41.5 504.0,44.9 504.0,186.0" fill="url(#grad33409)" stroke="none"/>
+  <polyline points="44.0,117.1 85.8,109.6 127.6,98.6 169.5,102.8 211.3,86.9 253.1,75.1 294.9,84.4 336.7,64.2 378.5,69.2 420.4,51.6 462.2,41.5 504.0,44.9" fill="none" stroke="#4f46e5" stroke-width="2.5"
+    stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="44.0" cy="117.1" r="3" class="cr-dot"/><circle cx="85.8" cy="109.6" r="3" class="cr-dot"/><circle cx="127.6" cy="98.6" r="3" class="cr-dot"/><circle cx="169.5" cy="102.8" r="3" class="cr-dot"/><circle cx="211.3" cy="86.9" r="3" class="cr-dot"/><circle cx="253.1" cy="75.1" r="3" class="cr-dot"/><circle cx="294.9" cy="84.4" r="3" class="cr-dot"/><circle cx="336.7" cy="64.2" r="3" class="cr-dot"/><circle cx="378.5" cy="69.2" r="3" class="cr-dot"/><circle cx="420.4" cy="51.6" r="3" class="cr-dot"/><circle cx="462.2" cy="41.5" r="3" class="cr-dot"/><circle cx="504.0" cy="44.9" r="3" class="cr-dot"/>
+</svg>
+</div><div class="cr-chart-card">
+  <div class="cr-chart-title">Conversions over time</div>
+  <svg viewBox="0 0 520 220" class="cr-chart" role="img" aria-label="Conversions over time">
+  <line x1="44" y1="18.0" x2="504" y2="18.0" class="cr-grid"/><text x="36" y="22.0" class="cr-ylabel">50</text><line x1="44" y1="102.0" x2="504" y2="102.0" class="cr-grid"/><text x="36" y="106.0" class="cr-ylabel">25</text><line x1="44" y1="186.0" x2="504" y2="186.0" class="cr-grid"/><text x="36" y="190.0" class="cr-ylabel">0</text><text x="44.0" y="208" class="cr-xlabel">Jul 09</text><text x="127.6" y="208" class="cr-xlabel">Jul 14</text><text x="211.3" y="208" class="cr-xlabel">Jul 20</text><text x="294.9" y="208" class="cr-xlabel">Jul 25</text><text x="378.5" y="208" class="cr-xlabel">Jul 30</text><text x="462.2" y="208" class="cr-xlabel">Aug 04</text>
+  <rect x="51.3" y="145.7" width="23.8" height="40.3" rx="3" fill="#4f46e5"/><rect x="89.6" y="135.6" width="23.8" height="50.4" rx="3" fill="#4f46e5"/><rect x="128.0" y="139.0" width="23.8" height="47.0" rx="3" fill="#4f46e5"/><rect x="166.3" y="125.5" width="23.8" height="60.5" rx="3" fill="#4f46e5"/><rect x="204.6" y="112.1" width="23.8" height="73.9" rx="3" fill="#4f46e5"/><rect x="243.0" y="122.2" width="23.8" height="63.8" rx="3" fill="#4f46e5"/><rect x="281.3" y="105.4" width="23.8" height="80.6" rx="3" fill="#4f46e5"/><rect x="319.6" y="95.3" width="23.8" height="90.7" rx="3" fill="#4f46e5"/><rect x="358.0" y="102.0" width="23.8" height="84.0" rx="3" fill="#4f46e5"/><rect x="396.3" y="81.8" width="23.8" height="104.2" rx="3" fill="#4f46e5"/><rect x="434.6" y="71.8" width="23.8" height="114.2" rx="3" fill="#4f46e5"/><rect x="473.0" y="75.1" width="23.8" height="110.9" rx="3" fill="#4f46e5"/>
+</svg>
+</div></div>
+  <div class="cr-table-card">
+  <div class="cr-chart-title">Top landing pages</div>
+  <table class="cr-table"><thead><tr><th>Top landing page</th><th>Sessions</th><th>Conv. rate</th></tr></thead><tbody><tr><td>/</td><td>6,420</td><td>3.1%</td></tr><tr><td>/services</td><td>3,180</td><td>5.4%</td></tr><tr><td>/pricing</td><td>2,240</td><td>7.8%</td></tr><tr><td>/blog/seo-guide</td><td>1,910</td><td>1.2%</td></tr><tr><td>/contact</td><td>1,020</td><td>12.6%</td></tr></tbody></table>
+</div>
+  <p class="cr-note">Traffic up 20% period-over-period, led by organic search to the SEO guide. Pricing page converts best — worth more internal links.</p>
+</section>
+<section class="cr-section">
+  <h2 class="cr-section-title"><span class="cr-dot-mark"></span>Paid Media — Google Ads</h2>
+  <div class="cr-kpis"><div class="cr-kpi">
+  <div class="cr-kpi-label">Ad spend</div>
+  <div class="cr-kpi-value">$3,120</div>
+  <span class="cr-delta cr-down">▲ +8.0%</span>
+</div><div class="cr-kpi">
+  <div class="cr-kpi-label">Clicks</div>
+  <div class="cr-kpi-value">4.2K</div>
+  <span class="cr-delta cr-up">▲ +12.0%</span>
+</div><div class="cr-kpi">
+  <div class="cr-kpi-label">Conversions</div>
+  <div class="cr-kpi-value">186</div>
+  <span class="cr-delta cr-up">▲ +22.4%</span>
+</div><div class="cr-kpi">
+  <div class="cr-kpi-label">Cost / conversion</div>
+  <div class="cr-kpi-value">$16.77</div>
+  <span class="cr-delta cr-up">▼ −11.8%</span>
+</div></div>
+  <div class="cr-charts"><div class="cr-chart-card">
+  <div class="cr-chart-title">Daily spend ($)</div>
+  <svg viewBox="0 0 520 220" class="cr-chart" role="img" aria-label="Daily spend ($)">
+  <line x1="44" y1="18.0" x2="504" y2="18.0" class="cr-grid"/><text x="36" y="22.0" class="cr-ylabel">500</text><line x1="44" y1="102.0" x2="504" y2="102.0" class="cr-grid"/><text x="36" y="106.0" class="cr-ylabel">250</text><line x1="44" y1="186.0" x2="504" y2="186.0" class="cr-grid"/><text x="36" y="190.0" class="cr-ylabel">0</text><text x="44.0" y="208" class="cr-xlabel">Jul 09</text><text x="127.6" y="208" class="cr-xlabel">Jul 14</text><text x="211.3" y="208" class="cr-xlabel">Jul 20</text><text x="294.9" y="208" class="cr-xlabel">Jul 25</text><text x="378.5" y="208" class="cr-xlabel">Jul 30</text><text x="462.2" y="208" class="cr-xlabel">Aug 04</text>
+  <rect x="51.3" y="125.5" width="23.8" height="60.5" rx="3" fill="#4f46e5"/><rect x="89.6" y="120.5" width="23.8" height="65.5" rx="3" fill="#4f46e5"/><rect x="128.0" y="115.4" width="23.8" height="70.6" rx="3" fill="#4f46e5"/><rect x="166.3" y="117.1" width="23.8" height="68.9" rx="3" fill="#4f46e5"/><rect x="204.6" y="105.4" width="23.8" height="80.6" rx="3" fill="#4f46e5"/><rect x="243.0" y="98.6" width="23.8" height="87.4" rx="3" fill="#4f46e5"/><rect x="281.3" y="100.3" width="23.8" height="85.7" rx="3" fill="#4f46e5"/><rect x="319.6" y="91.9" width="23.8" height="94.1" rx="3" fill="#4f46e5"/><rect x="358.0" y="93.6" width="23.8" height="92.4" rx="3" fill="#4f46e5"/><rect x="396.3" y="85.2" width="23.8" height="100.8" rx="3" fill="#4f46e5"/><rect x="434.6" y="81.8" width="23.8" height="104.2" rx="3" fill="#4f46e5"/><rect x="473.0" y="83.5" width="23.8" height="102.5" rx="3" fill="#4f46e5"/>
+</svg>
+</div></div>
+  <div class="cr-table-card">
+  <div class="cr-chart-title">Campaign performance</div>
+  <table class="cr-table"><thead><tr><th>Campaign</th><th>Spend</th><th>Conv.</th><th>CPA</th></tr></thead><tbody><tr><td>Brand — Search</td><td>$640</td><td>58</td><td>$11.03</td></tr><tr><td>Services — Search</td><td>$1,180</td><td>72</td><td>$16.39</td></tr><tr><td>Remarketing</td><td>$520</td><td>34</td><td>$15.29</td></tr><tr><td>Performance Max</td><td>$780</td><td>22</td><td>$35.45</td></tr></tbody></table>
+</div>
+  <p class="cr-note">Cost per conversion improved 12% after pausing two underperforming Performance Max asset groups.</p>
+</section>
+<section class="cr-section">
+  <h2 class="cr-section-title"><span class="cr-dot-mark"></span>Pipeline — HubSpot CRM</h2>
+  <div class="cr-kpis"><div class="cr-kpi">
+  <div class="cr-kpi-label">New contacts</div>
+  <div class="cr-kpi-value">486</div>
+  <span class="cr-delta cr-up">▲ +20.9%</span>
+</div><div class="cr-kpi">
+  <div class="cr-kpi-label">MQLs</div>
+  <div class="cr-kpi-value">174</div>
+  <span class="cr-delta cr-up">▲ +23.4%</span>
+</div><div class="cr-kpi">
+  <div class="cr-kpi-label">Deals won</div>
+  <div class="cr-kpi-value">54</div>
+  <span class="cr-delta cr-up">▲ +31.7%</span>
+</div><div class="cr-kpi">
+  <div class="cr-kpi-label">Revenue won</div>
+  <div class="cr-kpi-value">$128,400</div>
+  <span class="cr-delta cr-up">▲ +30.8%</span>
+</div></div>
+  <div class="cr-charts"><div class="cr-chart-card">
+  <div class="cr-chart-title">Deals won per day</div>
+  <svg viewBox="0 0 520 220" class="cr-chart" role="img" aria-label="Deals won per day">
+  <line x1="44" y1="18.0" x2="504" y2="18.0" class="cr-grid"/><text x="36" y="22.0" class="cr-ylabel">10</text><line x1="44" y1="102.0" x2="504" y2="102.0" class="cr-grid"/><text x="36" y="106.0" class="cr-ylabel">5</text><line x1="44" y1="186.0" x2="504" y2="186.0" class="cr-grid"/><text x="36" y="190.0" class="cr-ylabel">0</text><text x="44.0" y="208" class="cr-xlabel">Jul 09</text><text x="127.6" y="208" class="cr-xlabel">Jul 14</text><text x="211.3" y="208" class="cr-xlabel">Jul 20</text><text x="294.9" y="208" class="cr-xlabel">Jul 25</text><text x="378.5" y="208" class="cr-xlabel">Jul 30</text><text x="462.2" y="208" class="cr-xlabel">Aug 04</text>
+  <rect x="51.3" y="152.4" width="23.8" height="33.6" rx="3" fill="#4f46e5"/><rect x="89.6" y="135.6" width="23.8" height="50.4" rx="3" fill="#4f46e5"/><rect x="128.0" y="169.2" width="23.8" height="16.8" rx="3" fill="#4f46e5"/><rect x="166.3" y="118.8" width="23.8" height="67.2" rx="3" fill="#4f46e5"/><rect x="204.6" y="135.6" width="23.8" height="50.4" rx="3" fill="#4f46e5"/><rect x="243.0" y="102.0" width="23.8" height="84.0" rx="3" fill="#4f46e5"/><rect x="281.3" y="118.8" width="23.8" height="67.2" rx="3" fill="#4f46e5"/><rect x="319.6" y="85.2" width="23.8" height="100.8" rx="3" fill="#4f46e5"/><rect x="358.0" y="102.0" width="23.8" height="84.0" rx="3" fill="#4f46e5"/><rect x="396.3" y="68.4" width="23.8" height="117.6" rx="3" fill="#4f46e5"/><rect x="434.6" y="85.2" width="23.8" height="100.8" rx="3" fill="#4f46e5"/><rect x="473.0" y="51.6" width="23.8" height="134.4" rx="3" fill="#4f46e5"/>
+</svg>
+</div></div>
+  <div class="cr-table-card">
+  <div class="cr-chart-title">Pipeline by stage</div>
+  <table class="cr-table"><thead><tr><th>Deal stage</th><th>Deals</th><th>Value</th></tr></thead><tbody><tr><td>Appointment scheduled</td><td>62</td><td>$186,000</td></tr><tr><td>Qualified to buy</td><td>38</td><td>$142,500</td></tr><tr><td>Proposal sent</td><td>21</td><td>$98,700</td></tr><tr><td>Closed won</td><td>54</td><td>$128,400</td></tr></tbody></table>
+</div>
+  <p class="cr-note">Win rate climbing as MQL quality improves — 31% more revenue closed than the prior period.</p>
+</section>
+<section class="cr-section">
+  <h2 class="cr-section-title"><span class="cr-dot-mark"></span>Phone Leads — CallRail</h2>
+  <div class="cr-kpis"><div class="cr-kpi">
+  <div class="cr-kpi-label">Total calls</div>
+  <div class="cr-kpi-value">342</div>
+  <span class="cr-delta cr-up">▲ +14.8%</span>
+</div><div class="cr-kpi">
+  <div class="cr-kpi-label">First-time callers</div>
+  <div class="cr-kpi-value">214</div>
+  <span class="cr-delta cr-up">▲ +18.2%</span>
+</div><div class="cr-kpi">
+  <div class="cr-kpi-label">Qualified leads</div>
+  <div class="cr-kpi-value">128</div>
+  <span class="cr-delta cr-up">▲ +23.1%</span>
+</div><div class="cr-kpi">
+  <div class="cr-kpi-label">Avg. call duration</div>
+  <div class="cr-kpi-value">3:34</div>
+  <span class="cr-delta cr-up">▲ +9.2%</span>
+</div></div>
+  <div class="cr-charts"><div class="cr-chart-card">
+  <div class="cr-chart-title">Calls per day</div>
+  <svg viewBox="0 0 520 220" class="cr-chart" role="img" aria-label="Calls per day">
+  <line x1="44" y1="18.0" x2="504" y2="18.0" class="cr-grid"/><text x="36" y="22.0" class="cr-ylabel">20</text><line x1="44" y1="102.0" x2="504" y2="102.0" class="cr-grid"/><text x="36" y="106.0" class="cr-ylabel">10</text><line x1="44" y1="186.0" x2="504" y2="186.0" class="cr-grid"/><text x="36" y="190.0" class="cr-ylabel">0</text><text x="44.0" y="208" class="cr-xlabel">Jul 09</text><text x="127.6" y="208" class="cr-xlabel">Jul 14</text><text x="211.3" y="208" class="cr-xlabel">Jul 20</text><text x="294.9" y="208" class="cr-xlabel">Jul 25</text><text x="378.5" y="208" class="cr-xlabel">Jul 30</text><text x="462.2" y="208" class="cr-xlabel">Aug 04</text>
+  <rect x="51.3" y="135.6" width="23.8" height="50.4" rx="3" fill="#4f46e5"/><rect x="89.6" y="118.8" width="23.8" height="67.2" rx="3" fill="#4f46e5"/><rect x="128.0" y="144.0" width="23.8" height="42.0" rx="3" fill="#4f46e5"/><rect x="166.3" y="110.4" width="23.8" height="75.6" rx="3" fill="#4f46e5"/><rect x="204.6" y="93.6" width="23.8" height="92.4" rx="3" fill="#4f46e5"/><rect x="243.0" y="127.2" width="23.8" height="58.8" rx="3" fill="#4f46e5"/><rect x="281.3" y="85.2" width="23.8" height="100.8" rx="3" fill="#4f46e5"/><rect x="319.6" y="102.0" width="23.8" height="84.0" rx="3" fill="#4f46e5"/><rect x="358.0" y="68.4" width="23.8" height="117.6" rx="3" fill="#4f46e5"/><rect x="396.3" y="76.8" width="23.8" height="109.2" rx="3" fill="#4f46e5"/><rect x="434.6" y="51.6" width="23.8" height="134.4" rx="3" fill="#4f46e5"/><rect x="473.0" y="60.0" width="23.8" height="126.0" rx="3" fill="#4f46e5"/>
+</svg>
+</div></div>
+  <div class="cr-table-card">
+  <div class="cr-chart-title">Calls by source</div>
+  <table class="cr-table"><thead><tr><th>Source</th><th>Calls</th><th>Qualified</th></tr></thead><tbody><tr><td>Google Organic</td><td>142</td><td>58</td></tr><tr><td>Google Ads</td><td>96</td><td>44</td></tr><tr><td>Direct</td><td>58</td><td>16</td></tr><tr><td>Referral</td><td>46</td><td>10</td></tr></tbody></table>
+</div>
+  <p class="cr-note">Call volume up 15%. Organic search remains the top driver of qualified phone leads.</p>
+</section>
+<footer class="cr-footer">Confidential — prepared for Acme Home Services · Generated Aug 08, 2026 · Built with clientreport</footer>
+</div>
+</body>
+</html>

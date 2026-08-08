@@ -145,6 +145,10 @@ one small class.
 
 ## Contributing
 
+New connectors are the most valuable contribution — see
+[CONTRIBUTING.md](CONTRIBUTING.md) and
+[docs/connectors.md](docs/connectors.md#writing-a-connector).
+
 ```bash
 git clone https://github.com/nawazxz/clientreport
 cd clientreport

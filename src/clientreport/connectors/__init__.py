@@ -13,6 +13,7 @@ from .csv_source import CSVConnector
 from .demo import DemoConnector
 from .ga4 import GA4Connector
 from .google_ads import GoogleAdsConnector
+from .gsc import GSCConnector
 from .hubspot import HubSpotConnector
 from .meta_ads import MetaAdsConnector
 
@@ -22,6 +23,7 @@ _REGISTRY: dict[str, type[Connector]] = {
         DemoConnector,
         GA4Connector,
         GoogleAdsConnector,
+        GSCConnector,
         MetaAdsConnector,
         HubSpotConnector,
         CallRailConnector,

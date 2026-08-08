@@ -32,6 +32,21 @@ property_id = "123456789"          # Admin → Property Settings
 access_token = "env:GA4_ACCESS_TOKEN"
 ```
 
+## Google Search Console (`gsc`)
+
+Organic search performance (clicks, impressions, CTR, average position, top
+queries). Uses the same OAuth2 bearer token style as GA4, with the
+`webmasters.readonly` scope. `site_url` must match a verified property exactly —
+either a URL-prefix property (`https://acme.com/`) or a domain property
+(`sc-domain:acme.com`).
+
+```toml
+[[source]]
+type = "gsc"
+site_url = "https://acme.com/"
+access_token = "env:GSC_ACCESS_TOKEN"
+```
+
 ## Google Ads (`google_ads`)
 
 Needs three things: an OAuth2 access token, a developer token, and the customer

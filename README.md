@@ -102,6 +102,7 @@ Secrets are written as `env:NAME` references, so **configs are safe to commit**.
 | `type`        | Source              | Required config                                  |
 |---------------|---------------------|--------------------------------------------------|
 | `ga4`         | Google Analytics 4  | `property_id`, `access_token`                     |
+| `gsc`         | Google Search Console | `site_url`, `access_token`                      |
 | `google_ads`  | Google Ads          | `customer_id`, `developer_token`, `access_token`  |
 | `meta_ads`    | Meta (FB/IG) Ads    | `account_id`, `access_token`                      |
 | `hubspot`     | HubSpot CRM         | `token`                                           |
@@ -134,7 +135,7 @@ clientreport run acme.toml --pdf
 ## Roadmap
 
 - [ ] Scheduled runs + email delivery (`clientreport schedule`)
-- [ ] More connectors: LinkedIn Ads, GSC, Mailchimp, Shopify
+- [ ] More connectors: LinkedIn Ads, Mailchimp, Shopify
 - [ ] Multi-client batch mode (`clientreport run clients/*.toml`)
 - [ ] Custom section ordering and commentary blocks
 - [ ] Themeable report templates

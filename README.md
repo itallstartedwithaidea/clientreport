@@ -9,6 +9,7 @@ Google Analytics 4 · Google Ads · Meta Ads · HubSpot · CallRail · any CSV.
 
 A free, own-your-data alternative to AgencyAnalytics, DashThis and Whatagraph.
 
+[![CI](https://github.com/nawazxz/clientreport/actions/workflows/ci.yml/badge.svg)](https://github.com/nawazxz/clientreport/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/badge/pip-clientreport-4f46e5)](https://pypi.org/project/clientreport/)
 [![Python](https://img.shields.io/badge/python-3.11%2B-4f46e5)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)

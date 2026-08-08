@@ -18,7 +18,16 @@ def period():
 
 def test_registry_has_expected_connectors():
     keys = {c.key for c in available_connectors()}
-    assert {"demo", "ga4", "google_ads", "meta_ads", "hubspot", "callrail", "csv"} <= keys
+    assert {
+        "demo",
+        "ga4",
+        "google_ads",
+        "gsc",
+        "meta_ads",
+        "hubspot",
+        "callrail",
+        "csv",
+    } <= keys
 
 
 def test_unknown_connector_raises():
@@ -40,7 +49,7 @@ def test_demo_unknown_flavor_raises(period):
 
 def test_live_connectors_require_config(period):
     # No credentials → a friendly ConnectorError, never a raw traceback.
-    for key in ("ga4", "google_ads", "meta_ads", "hubspot", "callrail"):
+    for key in ("ga4", "google_ads", "gsc", "meta_ads", "hubspot", "callrail"):
         with pytest.raises(ConnectorError):
             get_connector(key, DictSource({})).fetch(period)
 
